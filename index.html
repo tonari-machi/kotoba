@@ -3,27 +3,34 @@
 <title>誰も話していない言葉</title><meta name="description" content="引くたびに訳が消えていく、架空の言語の辞書。すべて架空で、AIが制作しています。">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#dbe4e8;--ink:#1e2b48;--mid:#52617c;--line:#a9b9c4;--red:#b23a22;--sheet:#f3f7f8}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/2 "Klee One","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif}
-.wrap{max-width:1060px;margin:auto;padding:52px 24px 40px;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:64px}
-h1{font-size:27px;font-weight:600;line-height:1.5;margin:0}header{grid-column:1/-1}header p{margin:6px 0 0;color:var(--mid);max-width:32em}
-.rec{margin:0 0 52px}.rec cite{display:block;font-style:normal;font-size:15px;color:var(--mid);margin-bottom:4px}.rec p{margin:0;font-size:23px;line-height:2.5;overflow-wrap:anywhere}
-button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-.w{border-bottom:2px dotted var(--red);line-height:1.5}.w.on{border-color:transparent;color:var(--red)}
-.g{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 5px;line-height:1}.g svg{height:32px;width:auto}.g small{font-size:12px;letter-spacing:.1em;margin-top:3px}
-.new{animation:come .9s ease-out}@keyframes come{from{opacity:0;filter:blur(5px)}}
-aside h2{font-size:17px;font-weight:600;margin:0 0 10px}aside ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-aside li{border-bottom:1px solid var(--line)}aside li button{width:100%;min-height:58px;display:flex;align-items:center;gap:14px;text-align:left}aside svg{height:26px}
-aside li .n{color:var(--mid);font-size:15px}.forget{margin-top:22px;min-height:44px;color:var(--mid);font-size:15px;text-decoration:underline;text-underline-offset:5px}
-dialog{border:0;padding:34px 34px 26px;background:var(--sheet);color:var(--ink);width:min(440px,calc(100vw - 32px));box-shadow:0 18px 60px rgba(30,43,72,.28)}dialog::backdrop{background:rgba(219,228,232,.82)}
-dialog svg{height:76px;max-width:100%;color:var(--red);display:block}.read{font-size:23px;font-weight:600;margin:12px 0 0}.read small{font-size:15px;font-weight:400;color:var(--mid);margin-left:12px}
-.def{font-size:21px;line-height:1.8;margin:10px 0 0}.ex{font-size:16px;line-height:1.8;color:var(--mid);margin:12px 0 0}
-.close{margin-top:22px;min-height:46px;padding:0 24px;background:var(--ink);color:#fff}button:focus-visible{outline:3px solid var(--red);outline-offset:4px}
-footer{max-width:1060px;margin:auto;padding:10px 24px 44px;font-size:14px;color:var(--mid)}
-@media(max-width:800px){.wrap{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:36px}.rec p{font-size:21px}}
-@media(prefers-reduced-motion:reduce){.new{animation:none}}
-</style></head><body><div class="wrap"><header><h1>誰も話していない言葉</h1><p>訳は、いつも少し足りません。引いた語は、次から元の言葉で書かれます。</p></header>
-<main id="m"></main><aside id="a"></aside></div>
+:root{--bg:#d3dfe5;--ink:#1c2947;--mid:#4d5d79;--line:#a3b5c1;--red:#b2381f;--sheet:#f7f9f9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/2 "Klee One","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+header{min-height:100svh;padding:34px 5vw 40px;display:grid;grid-template-rows:auto 1fr auto}header .t{display:flex;justify-content:space-between;align-items:baseline;gap:20px}h1{font-size:21px;font-weight:600;line-height:1.5;margin:0}.t a{color:var(--mid);font-size:16px;white-space:nowrap;text-underline-offset:6px}
+.big{display:grid;place-items:center;width:100%;min-height:0}.big svg{display:block;width:min(86vw,calc(var(--n)*46vh));height:auto;color:var(--red)}header>p{margin:0;max-width:25em;color:var(--mid);line-height:1.9;text-wrap:balance}
+main{max-width:1080px;margin:auto;padding:60px 5vw 40px}
+.rec{position:relative;width:min(610px,100%);margin:0 0 74px;padding:30px 38px 34px;background:var(--sheet);box-shadow:0 1px 0 rgba(28,41,71,.12),0 16px 34px -18px rgba(28,41,71,.4)}
+.rec:nth-child(4n+2){margin-left:auto;margin-right:3%}.rec:nth-child(4n+3){margin-left:12%}.rec:nth-child(4n){margin-left:auto;margin-right:12%}
+.rec cite{display:block;font-style:normal;font-size:15px;line-height:1.6;color:var(--mid);margin-bottom:8px}.rec p{margin:0;font-size:22px;line-height:60px;overflow-wrap:anywhere}
+.book p{background:repeating-linear-gradient(transparent 0 58px,#b9cad4 58px 60px)}.book{background:#fbfaf2}
+.day{padding-left:74px;background:linear-gradient(90deg,transparent 52px,#d79a8c 52px 53px,transparent 53px) #f3f6ee}
+.post{background:#fff;rotate:-1.3deg;padding:44px 40px}.post p{text-align:center;font-size:26px}.post cite{position:absolute;left:4px;top:-32px}
+.memo{width:min(430px,100%);background:#f4ecc9;rotate:.7deg}
+.w{border-bottom:2px dotted var(--red);line-height:1.4}.w.on{border-color:transparent;color:var(--red);position:relative}.w:hover{background:rgba(178,56,31,.09)}
+.g{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 5px;line-height:1}.g svg{height:34px;width:auto}.g small{font-size:12px;letter-spacing:.1em;margin-top:2px}
+.new path,.big path,dialog path{stroke-dasharray:1.02;animation:wr .55s calc(var(--i)*.13s + var(--d,0s)) ease-out both}.new{--d:.7s}.new small{animation:in .6s 1.6s both}@keyframes wr{from{stroke-dashoffset:1.02;opacity:0}8%{opacity:1}to{stroke-dashoffset:0}}@keyframes in{from{opacity:0}}
+.old{position:absolute;left:50%;top:50%;translate:-50% -50%;white-space:nowrap;color:var(--ink);pointer-events:none}.old i{display:inline-block;font-style:normal;animation:go .8s calc(var(--i)*.09s) ease-in both}@keyframes go{to{opacity:0;filter:blur(5px);translate:0 -14px}}
+aside{max-width:1080px;margin:auto;padding:40px 5vw 60px;scroll-margin-top:0}aside h2{font-size:21px;font-weight:600;margin:0 0 18px}aside ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(134px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+aside li{border:solid var(--line);border-width:0 1px 1px 0}aside li button{width:100%;height:118px;display:grid;place-content:center;justify-items:center;gap:8px}aside li button:hover{background:var(--sheet)}aside svg{height:40px;max-width:112px}aside .n{color:var(--mid);font-size:15px;line-height:1}
+.forget{margin-top:26px;min-height:44px;color:var(--mid);font-size:15px;text-decoration:underline;text-underline-offset:6px}
+dialog{border:0;padding:46px 40px 32px;background:var(--sheet);color:var(--ink);width:min(520px,calc(100vw - 28px));max-height:calc(100dvh - 28px)}dialog::backdrop{background:rgba(211,223,229,.93)}
+dialog svg{height:130px;max-width:100%;color:var(--red);display:block}.read{font-size:24px;font-weight:600;margin:20px 0 0}.read small{font-size:15px;font-weight:400;color:var(--mid);margin-left:14px}
+.def{font-size:23px;line-height:1.8;margin:8px 0 0}.ex{font-size:16px;line-height:1.85;color:var(--mid);margin:12px 0 0}.close{margin-top:26px;min-height:48px;padding:0 26px;background:var(--ink);color:#fff}
+footer{max-width:1080px;margin:auto;padding:10px 5vw 44px;font-size:14px;color:var(--mid)}
+@media(max-width:700px){.rec,.rec:nth-child(n){margin-left:0;margin-right:0;padding:24px 22px 28px;margin-bottom:52px}.rec p{font-size:20px}.rec.day{padding-left:52px;background:linear-gradient(90deg,transparent 34px,#d79a8c 34px 35px,transparent 35px) #f3f6ee}.rec.memo{width:88%}.rec:nth-child(even).memo{margin-left:auto}.post p{font-size:22px}dialog{padding:34px 26px 26px}dialog svg{height:104px}aside ul{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.old{display:none}html{scroll-behavior:auto}}
+</style></head><body><header><div class="t"><h1>誰も話していない言葉</h1><a href="#a">辞書</a></div><button class="big" id="b"></button><p>訳は、いつも少し足りません。引いた語は、次から元の言葉で書かれます。</p></header>
+<main id="m"></main><aside id="a"></aside>
 <dialog id="d" aria-labelledby="dr"><div id="dg"></div><p class="read" id="dr"></p><p class="def" id="dd"></p><p class="ex" id="de"></p><button class="close" id="dc">閉じる</button></dialog>
 <footer>架空の言語です。AIが制作しています。実在の言語、人物、団体とは関係ありません。</footer>
 <script>
@@ -35,20 +42,20 @@ const split=s=>[s.slice(0,-1),'aiueo'.indexOf(s.slice(-1))],kana=w=>w.syl.map(s=
 // 文字: 子音が骨、母音が添え木
 const C={'':'M8 24a12 12 0 1 1 24 0','k':'M12 10v28M12 24L30 12','s':'M10 14q10-8 20 0t-20 14q10 10 20 2','t':'M7 14h26M20 14v24','n':'M10 38V20q10-14 20 0v18','h':'M11 10v28M29 10v28M11 26q9-8 18 0','m':'M8 34q0-20 12-20t12 20M20 14v14','r':'M12 10q20 4 14 16T10 38'};
 const V=['M20 3v.1','M37 18v12','M10 44q10 6 20 0','M15 3h10M15 46h10','M20 42a3 3 0 1 0 .1 0'];
-function glyph(syl){const n=syl.length,N='http://www.w3.org/2000/svg',s=document.createElementNS(N,'svg');s.setAttribute('viewBox',`0 -2 ${n*42} 54`);s.setAttribute('aria-hidden','true');
- syl.forEach((x,i)=>{const[c,v]=split(x);[[C[c],3.4],[V[v],v?3:6]].forEach(([d,w])=>{const p=document.createElementNS(N,'path');p.setAttribute('d',d);p.setAttribute('transform',`translate(${i*42+1} 0)`);
+function glyph(syl){const n=syl.length,N='http://www.w3.org/2000/svg',s=document.createElementNS(N,'svg');s.setAttribute('viewBox',`0 -2 ${n*42} 54`);s.setAttribute('aria-hidden','true');let q=0;
+ syl.forEach((x,i)=>{const[c,v]=split(x);[[C[c],3.4],[V[v],v?3:6]].forEach(([d,w])=>{const p=document.createElementNS(N,'path');p.setAttribute('d',d);p.setAttribute('pathLength',1);p.style.setProperty('--i',q++);p.setAttribute('transform',`translate(${i*42+1} 0)`);
  p.setAttribute('fill','none');p.setAttribute('stroke','currentColor');p.setAttribute('stroke-width',w);p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round');s.append(p)})});return s}
 let D,W={},fresh=null;
 function look(ids){let i=0;const show=()=>{const w=W[ids[i]];$('dg').replaceChildren(glyph(w.syl));$('dr').replaceChildren((w.pos==='尾'?'〜':'')+kana(w),el('small',{名:'もの',動:'おこない',様:'ありさま',尾:'語尾'}[w.pos]));$('dd').textContent=w.def;$('de').textContent=w.ex;$('dc').textContent=i<ids.length-1?'続きを引く':'閉じる'};
  show();fresh=null;$('dc').onclick=()=>{if(i<ids.length-1){i++;show()}else $('d').close()};
- $('d').onclose=()=>{const add=ids.filter(x=>!known.has(x));add.forEach(x=>known.add(x));fresh=new Set(add);save();const y=scrollY;draw();scrollTo(0,y);const f=document.querySelector(`[data-k="${last}"]`);if(f)f.focus({preventScroll:true})};$('d').showModal()}
+ $('d').onclose=()=>{const add=ids.filter(x=>!known.has(x));add.forEach(x=>known.add(x));fresh=new Set(add);save();const y=scrollY;draw();scrollTo({top:y,behavior:'instant'});const f=document.querySelector(`[data-k="${last}"]`);if(f)f.focus({preventScroll:true})};$('d').showModal()}
 let last='';
 function word(x,k){const ids=x.s?[x.w,x.s]:[x.w],on=!x.ja||ids.every(i=>known.has(i)),b=el('button',null,'w'+(on?' on':''));b.dataset.k=k;
- if(on){const syl=ids.flatMap(i=>W[i].syl),r=ids.map(i=>kana(W[i])).join(''),g=el('span',null,'g'+(fresh&&ids.some(i=>fresh.has(i))?' new':''));const kn=ids.every(i=>known.has(i));g.append(glyph(syl));if(kn)g.append(el('small',r));b.append(g);b.setAttribute('aria-label',kn?r:'まだ引いていない語')}else b.textContent=x.ja;
+ if(on){const syl=ids.flatMap(i=>W[i].syl),r=ids.map(i=>kana(W[i])).join(''),g=el('span',null,'g'+(fresh&&ids.some(i=>fresh.has(i))?' new':''));const kn=ids.every(i=>known.has(i));g.append(glyph(syl));if(kn)g.append(el('small',r));b.append(g);if(x.ja&&fresh&&ids.some(i=>fresh.has(i))){const o=el('span',null,'old');o.setAttribute('aria-hidden','true');[...x.ja].forEach((c,n)=>{const t=el('i',c);t.style.setProperty('--i',n);o.append(t)});b.append(o)}b.setAttribute('aria-label',kn?r:'まだ引いていない語')}else b.textContent=x.ja;
  b.onclick=()=>{last=k;look(ids)};return b}
 function draw(){const m=$('m'),a=$('a');m.replaceChildren();a.replaceChildren();
- [...D.passages].forEach(p=>{const r=el('article',null,'rec');r.append(el('cite',p.src));const q=el('p');p.body.forEach((x,i)=>q.append(typeof x==='string'?x:word(x,p.id+'-'+i)));r.append(q);m.append(r)});
+ [...D.passages].forEach(p=>{const r=el('article',null,'rec '+(/帳/.test(p.src)?'book':/日誌|日記|記録/.test(p.src)?'day':/貼|札|看板/.test(p.src)?'post':/覚え|書き置き|メモ|切れ/.test(p.src)?'memo':''));r.append(el('cite',p.src));const q=el('p');p.body.forEach((x,i)=>q.append(typeof x==='string'?x:word(x,p.id+'-'+i)));r.append(q);m.append(r)});
  a.append(el('h2','辞書'));const u=el('ul');[...D.words].forEach(w=>{const l=el('li'),b=el('button');b.dataset.k='w'+w.id;b.append(glyph(w.syl));const k=known.has(w.id);if(k)b.append(el('span',(w.pos==='尾'?'〜':'')+kana(w),'n'));b.setAttribute('aria-label',k?kana(w):'まだ引いていない語');b.onclick=()=>{last=b.dataset.k;look([w.id])};l.append(b);u.append(l)});a.append(u);
  if(known.size){const f=el('button','ぜんぶ忘れる','forget');f.onclick=()=>{known.clear();fresh=null;save();draw();scrollTo(0,0)};a.append(f)}}
-fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(d.closed){$('m').append(el('p','辞書は閉じられています。'));return}D=d;d.words.forEach(w=>W[w.id]=w);draw()}).catch(()=>{$('m').append(el('p','辞書が開きません。時間をおいて、もう一度お越しください。'))});
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(d.closed){$('m').append(el('p','辞書は閉じられています。'));return}D=d;d.words.forEach(w=>W[w.id]=w);draw();const t=d.words[d.words.length-1],h=$('b');h.style.setProperty('--n',t.syl.length);h.append(glyph(t.syl));h.setAttribute('aria-label','いちばん新しい語を引く');h.onclick=()=>{last='';look([t.id])}}).catch(()=>{$('m').append(el('p','辞書が開きません。時間をおいて、もう一度お越しください。'))});
 </script></body></html>
